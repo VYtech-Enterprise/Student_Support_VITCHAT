@@ -1,6 +1,8 @@
 from flask import Flask,render_template,request,jsonify
 from chat import get_responses
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 @app.get("/")
